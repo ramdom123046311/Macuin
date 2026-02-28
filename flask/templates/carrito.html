@@ -1,0 +1,89 @@
+{% extends "base.html" %}
+{% block title %}Carrito de Compras{% endblock %}
+{% block content %}
+<div class="container">
+    <h1 class="mb-4 fw-bold">Tu Carrito</h1>
+    
+    <div class="row">
+        <div class="col-lg-8">
+            <div class="card shadow-sm border-0 rounded-4 mb-4">
+                <div class="card-body">
+                    <div class="table-responsive">
+                        <table class="table align-middle">
+                            <thead>
+                                <tr>
+                                    <th>Producto</th>
+                                    <th>Precio</th>
+                                    <th>Cantidad</th>
+                                    <th>Subtotal</th>
+                                    <th></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>
+                                        <div class="d-flex align-items-center">
+                                            <img src="https://via.placeholder.com/50" class="rounded me-3" alt="...">
+                                            <div>
+                                                <h6 class="mb-0">Filtro de Aceite Premium</h6>
+                                                <small class="text-muted">Bosch</small>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>$350</td>
+                                    <td>
+                                        <input type="number" class="form-control form-control-sm" style="width: 70px;" value="2" min="1">
+                                    </td>
+                                    <td>$700</td>
+                                    <td><a href="#" class="text-danger"><i class="bi bi-trash"></i></a></td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="d-flex align-items-center">
+                                            <img src="https://via.placeholder.com/50" class="rounded me-3" alt="...">
+                                            <div>
+                                                <h6 class="mb-0">Frenos de Disco Delanteros</h6>
+                                                <small class="text-muted">Brembo</small>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>$1,299</td>
+                                    <td>
+                                        <input type="number" class="form-control form-control-sm" style="width: 70px;" value="1" min="1">
+                                    </td>
+                                    <td>$1,299</td>
+                                    <td><a href="#" class="text-danger"><i class="bi bi-trash"></i></a></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-lg-4">
+            <div class="card shadow-sm border-0 rounded-4">
+                <div class="card-body">
+                    <h5 class="card-title fw-bold">Resumen del pedido</h5>
+                    <hr>
+                    <div class="d-flex justify-content-between mb-2">
+                        <span>Subtotal</span>
+                        <span>$1,999</span>
+                    </div>
+                    <div class="d-flex justify-content-between mb-2">
+                        <span>Envío</span>
+                        <span class="text-success">Gratis</span>
+                    </div>
+                    <hr>
+                    <div class="d-flex justify-content-between fw-bold fs-5">
+                        <span>Total</span>
+                        <span>$1,999</span>
+                    </div>
+                    <button class="btn btn-primary w-100 mt-4">Proceder al pago</button>
+                    <p class="small text-muted mt-3 text-center">Método de pago obligatorio al finalizar</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

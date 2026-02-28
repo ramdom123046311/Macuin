@@ -1,0 +1,89 @@
+{% extends "base.html" %}
+{% block title %}Catálogo de Autopartes{% endblock %}
+{% block content %}
+<div class="container">
+    <h1 class="mb-4 fw-bold">Catálogo de Autopartes</h1>
+    <p class="lead">Encuentra las mejores autopartes para tu vehículo</p>
+
+    <!-- Barra de búsqueda y filtros -->
+    <div class="row g-3 mb-4">
+        <div class="col-md-6">
+            <div class="input-group">
+                <span class="input-group-text bg-white"><i class="bi bi-search"></i></span>
+                <input type="text" class="form-control" placeholder="Buscar autopartes por nombre o descripción...">
+            </div>
+        </div>
+        <div class="col-md-3">
+            <select class="form-select">
+                <option selected>Categoría: Todas</option>
+                <option>Frenos</option>
+                <option>Electricidad</option>
+                <option>Filtros</option>
+            </select>
+        </div>
+        <div class="col-md-3">
+            <select class="form-select">
+                <option selected>Marca: Todas</option>
+                <option>Brembo</option>
+                <option>Bosch</option>
+                <option>LTH</option>
+            </select>
+        </div>
+    </div>
+
+    <p class="text-muted">Mostrando 9 de 9 productos</p>
+
+    <!-- Grid de productos -->
+    <div class="row g-4">
+        <!-- Producto 1 -->
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm border-0 rounded-4">
+                <div class="card-body">
+                    <span class="badge bg-success mb-2">15 disponibles</span>
+                    <span class="badge bg-warning text-dark mb-2 ms-1">frenos</span>
+                    <h5 class="card-title fw-bold">Frenos de Disco Delanteros</h5>
+                    <p class="card-text text-primary fw-semibold">Brembo</p>
+                    <p class="card-text small text-muted">Frenos de disco de alta calidad para mayor seguridad y rendimiento. Compatible con la mayoría...</p>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <span class="h5 fw-bold">$1,299</span>
+                        <a href="/producto/1" class="btn btn-outline-primary btn-sm">Ver detalles</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Producto 2 -->
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm border-0 rounded-4">
+                <div class="card-body">
+                    <span class="badge bg-success mb-2">45 disponibles</span>
+                    <span class="badge bg-warning text-dark mb-2 ms-1">filtros</span>
+                    <h5 class="card-title fw-bold">Filtro de Aceite Premium</h5>
+                    <p class="card-text text-primary fw-semibold">Bosch</p>
+                    <p class="card-text small text-muted">Filtro de aceite de alta eficiencia que protege el motor contra impurezas y prolonga su vida útil.</p>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <span class="h5 fw-bold">$350</span>
+                        <a href="/producto/2" class="btn btn-outline-primary btn-sm">Ver detalles</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Producto 3 -->
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm border-0 rounded-4">
+                <div class="card-body">
+                    <span class="badge bg-success mb-2">8 disponibles</span>
+                    <span class="badge bg-warning text-dark mb-2 ms-1">electricidad</span>
+                    <h5 class="card-title fw-bold">Batería 12V 75Ah</h5>
+                    <p class="card-text text-primary fw-semibold">LTH</p>
+                    <p class="card-text small text-muted">Batería de arranque libre de mantenimiento con tecnología de calcio que garantiza mayor...</p>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <span class="h5 fw-bold">$1,850</span>
+                        <a href="/producto/3" class="btn btn-outline-primary btn-sm">Ver detalles</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Repetir para más productos... -->
+    </div>
+</div>
+{% endblock %}

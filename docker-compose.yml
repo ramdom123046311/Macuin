@@ -1,0 +1,71 @@
+version: '3.8'
+
+services:
+  db:
+    image: mysql:8.0
+    container_name: macuin_db
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpassword
+      MYSQL_DATABASE: macuin
+      MYSQL_USER: macuin_user
+      MYSQL_PASSWORD: macuin_pass
+    ports:
+      - "3306:3306"
+    volumes:
+      - ./database/init.sql:/docker-entrypoint-initdb.d/init.sql
+      - db_data:/var/lib/mysql
+    networks:
+      - macuin_network
+
+  api:
+    build: ./api
+    container_name: macuin_api
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    depends_on:
+      - db
+    environment:
+      DATABASE_URL: mysql+pymysql://macuin_user:macuin_pass@db:3306/macuin
+    networks:
+      - macuin_network
+    volumes:
+      - ./api:/app
+
+  client_external:
+    build: ./flask
+    container_name: macuin_client_external
+    restart: unless-stopped
+    ports:
+      - "5000:5000"
+    depends_on:
+      - api
+    environment:
+      API_BASE_URL: http://api:8000
+    networks:
+      - macuin_network
+    volumes:
+      - ./flask:/app
+
+  client_internal:
+    build: ./laravel
+    container_name: macuin_client_internal
+    restart: unless-stopped
+    ports:
+      - "8080:80"
+    depends_on:
+      - api
+    environment:
+      API_BASE_URL: http://api:8000
+    networks:
+      - macuin_network
+    volumes:
+      - ./laravel:/var/www/html
+
+volumes:
+  db_data:
+
+networks:
+  macuin_network:
+    driver: bridge

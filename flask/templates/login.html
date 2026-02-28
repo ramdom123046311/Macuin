@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block title %}Iniciar Sesión{% endblock %}
+{% block content %}
+<div class="container">
+    <div class="row justify-content-center">
+        <div class="col-md-6 col-lg-5">
+            <div class="card shadow border-0 rounded-4 mt-5">
+                <div class="card-body p-5">
+                    <h2 class="text-center mb-4 fw-bold">Bienvenido a Macuin</h2>
+                    <p class="text-center text-muted mb-4">Sistema de Gestión de Autopartes</p>
+                    
+                    <form>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Correo Electrónico</label>
+                            <input type="email" class="form-control form-control-lg" id="email" placeholder="ejemplo@correo.com" value="admin@gmail.com">
+                        </div>
+                        <div class="mb-3">
+                            <label for="password" class="form-label">Contraseña</label>
+                            <input type="password" class="form-control form-control-lg" id="password" placeholder="********" value="12345">
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-lg w-100">Iniciar Sesión</button>
+                    </form>
+                    
+                    <div class="text-center mt-3">
+                        <a href="#" class="text-decoration-none">¿No tienes una cuenta? Regístrate aquí</a>
+                    </div>
+                    
+                    <hr class="my-4">
+                    
+                    <div class="small text-muted text-center">
+                        <p>Credenciales de prueba:</p>
+                        <p><strong>Admin:</strong> admin@gmail.com / 12345</p>
+                        <p><strong>Cliente:</strong> cliente@gmail.com / 12345</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block title %}Detalle del Producto{% endblock %}
+{% block content %}
+<div class="container">
+    <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="/catalogo">Catálogo</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Filtro de Aceite Premium</li>
+        </ol>
+    </nav>
+
+    <div class="row g-5">
+        <div class="col-md-6">
+            <img src="https://via.placeholder.com/600x400?text=Producto" class="img-fluid rounded-4 shadow" alt="Producto">
+        </div>
+        <div class="col-md-6">
+            <h1 class="fw-bold">Filtro de Aceite Premium</h1>
+            <p class="text-primary fw-semibold fs-4">Bosch</p>
+            <p class="display-6 fw-bold text-dark">$350</p>
+            <p class="text-muted">IVA incluido</p>
+
+            <h5 class="mt-4">Descripción del Producto</h5>
+            <p>Filtro de aceite de alta eficiencia que protege el motor contra impurezas y prolonga su vida útil.</p>
+
+            <h5 class="mt-4">Especificaciones</h5>
+            <ul class="list-unstyled">
+                <li><strong>Marca:</strong> Bosch</li>
+                <li><strong>Categoría:</strong> filtros</li>
+                <li><strong>Disponibilidad:</strong> <span class="badge bg-success">En stock</span></li>
+                <li><strong>SKU:</strong> AP-000002</li>
+            </ul>
+
+            <div class="row g-2 mt-4">
+                <div class="col-auto">
+                    <label for="cantidad" class="form-label">Cantidad</label>
+                    <input type="number" class="form-control" id="cantidad" value="1" min="1" max="45" style="width: 100px;">
+                </div>
+                <div class="col align-self-end">
+                    <button class="btn btn-primary btn-lg"><i class="bi bi-cart-plus"></i> Agregar al Carrito</button>
+                </div>
+            </div>
+            <p class="small text-muted mt-2">Máximo: 45 unidades disponibles</p>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block title %}Mis Pedidos{% endblock %}
+{% block content %}
+<div class="container">
+    <h1 class="mb-4 fw-bold">Mis Pedidos</h1>
+    
+    <div class="list-group">
+        <div class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+            <div>
+                <h6 class="mb-1">Pedido #1234</h6>
+                <small class="text-muted">Fecha: 15/02/2026</small>
+                <p class="mb-1">Total: $1,999</p>
+            </div>
+            <div>
+                <span class="badge bg-warning text-dark">Enviado</span>
+                <a href="#" class="btn btn-sm btn-outline-primary ms-2">Ver detalle</a>
+            </div>
+        </div>
+        <div class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+            <div>
+                <h6 class="mb-1">Pedido #1235</h6>
+                <small class="text-muted">Fecha: 10/02/2026</small>
+                <p class="mb-1">Total: $350</p>
+            </div>
+            <div>
+                <span class="badge bg-success">Entregado</span>
+                <a href="#" class="btn btn-sm btn-outline-primary ms-2">Ver detalle</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
