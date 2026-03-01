@@ -1,0 +1,56 @@
+body {
+    font-family: 'Inter', sans-serif;
+    color: #1F2937;
+    background-color: #F8F9FA !important;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.product-img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+}
+
+.font-weight-semibold {
+    font-weight: 600;
+}
+
+.input-qty {
+    width: 60px;
+    border-radius: 6px;
+}
+
+.trash-icon {
+    opacity: 0.7;
+    transition: opacity 0.2s;
+}
+
+.trash-icon:hover {
+    opacity: 1;
+}
+
+.btn-outline-primary {
+    color: #3B82F6;
+    border-color: #3B82F6;
+}
+
+.btn-outline-primary:hover {
+    background-color: #3B82F6;
+    color: white;
+}
+
+.btn-checkout {
+    background-color: #1D4ED8;
+    border-radius: 8px;
+    transition: background-color 0.2s;
+}
+
+.btn-checkout:hover {
+    background-color: #1E40AF;
+}
+
+.border-gray {
+    border-color: #E5E7EB;
+}

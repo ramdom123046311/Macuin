@@ -1,46 +1,218 @@
-{% extends "base.html" %}
-{% block title %}Detalle del Producto{% endblock %}
-{% block content %}
-<div class="container">
-    <nav aria-label="breadcrumb">
-        <ol class="breadcrumb">
-            <li class="breadcrumb-item"><a href="/catalogo">Catálogo</a></li>
-            <li class="breadcrumb-item active" aria-current="page">Filtro de Aceite Premium</li>
-        </ol>
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MACUIN - Detalle del Producto</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/static/css/productos.css">
+</head>
+
+<body class="bg-light">
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom py-3 mb-4">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="/" style="color: #0d6efd; letter-spacing: 0.5px;">MACUIN</a>
+            <button class="navbar-toggler border-0 focus-ring focus-ring-light" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center gap-2">
+                    <li class="nav-item">
+                        <a class="nav-link text-muted d-flex align-items-center gap-1 fw-medium" href="/catalogo">
+                            <i class="bi bi-grid-3x3-gap"></i> Catálogo
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-muted d-flex align-items-center gap-1" href="/carrito">
+                            <i class="bi bi-cart"></i> Carrito
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-muted d-flex align-items-center gap-1" href="/pedidos">
+                            <i class="bi bi-box-seam"></i> Mis Pedidos
+                        </a>
+                    </li>
+                    <li class="nav-item ms-lg-3">
+                        <div class="d-flex align-items-center bg-light rounded-pill px-3 py-1 border"
+                            style="cursor: pointer;">
+                            <i class="bi bi-person-circle fs-5 text-primary me-2"></i>
+                            <span class="fw-medium text-dark small">Cliente</span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
     </nav>
 
-    <div class="row g-5">
-        <div class="col-md-6">
-            <img src="https://via.placeholder.com/600x400?text=Producto" class="img-fluid rounded-4 shadow" alt="Producto">
-        </div>
-        <div class="col-md-6">
-            <h1 class="fw-bold">Filtro de Aceite Premium</h1>
-            <p class="text-primary fw-semibold fs-4">Bosch</p>
-            <p class="display-6 fw-bold text-dark">$350</p>
-            <p class="text-muted">IVA incluido</p>
+    <!-- Main Content -->
+    <main class="container mb-5">
+        <!-- Breadcrumb -->
+        <nav aria-label="breadcrumb" class="mb-4">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="/catalogo" class="text-decoration-none text-muted">Catálogo</a>
+                </li>
+                <li class="breadcrumb-item"><a href="#" class="text-decoration-none text-muted">Frenos</a></li>
+                <li class="breadcrumb-item active fw-medium text-dark" aria-current="page">Frenos de Disco Delanteros
+                </li>
+            </ol>
+        </nav>
 
-            <h5 class="mt-4">Descripción del Producto</h5>
-            <p>Filtro de aceite de alta eficiencia que protege el motor contra impurezas y prolonga su vida útil.</p>
+        <div class="row g-5">
+            <!-- Left Column: Images and Info -->
+            <div class="col-lg-6">
+                <!-- Main Image Card -->
+                <div
+                    class="card border border-gray rounded-4 mb-4 position-relative overflow-hidden shadow-sm product-img-card bg-white p-4">
+                    <!-- Stock Badge -->
+                    <span class="badge badge-stock position-absolute top-0 end-0 m-3 shadow-sm">
+                        <i class="bi bi-check-circle-fill me-1"></i> Stock: 15
+                    </span>
 
-            <h5 class="mt-4">Especificaciones</h5>
-            <ul class="list-unstyled">
-                <li><strong>Marca:</strong> Bosch</li>
-                <li><strong>Categoría:</strong> filtros</li>
-                <li><strong>Disponibilidad:</strong> <span class="badge bg-success">En stock</span></li>
-                <li><strong>SKU:</strong> AP-000002</li>
-            </ul>
-
-            <div class="row g-2 mt-4">
-                <div class="col-auto">
-                    <label for="cantidad" class="form-label">Cantidad</label>
-                    <input type="number" class="form-control" id="cantidad" value="1" min="1" max="45" style="width: 100px;">
+                    <!-- Product Image -->
+                    <img src="/static/img/Frenos.jpg" alt="Frenos de Disco"
+                        class="img-fluid rounded w-100 object-fit-cover" style="height: 350px;"
+                        onerror="this.src='https://via.placeholder.com/600x400'">
                 </div>
-                <div class="col align-self-end">
-                    <button class="btn btn-primary btn-lg"><i class="bi bi-cart-plus"></i> Agregar al Carrito</button>
+
+                <!-- Info Cards -->
+                <div class="row g-3">
+                    <div class="col-4">
+                        <div class="info-card card text-center p-3 h-100 border-gray shadow-sm">
+                            <i class="bi bi-truck fs-4 text-primary mb-2"></i>
+                            <span class="small fw-medium">Envío Rápido</span>
+                            <span class="small text-muted" style="font-size: 0.75rem;">24-48 hrs</span>
+                        </div>
+                    </div>
+                    <div class="col-4">
+                        <div class="info-card card text-center p-3 h-100 border-gray shadow-sm">
+                            <i class="bi bi-shield-check fs-4 text-success mb-2"></i>
+                            <span class="small fw-medium">Garantía</span>
+                            <span class="small text-muted" style="font-size: 0.75rem;">1 Año</span>
+                        </div>
+                    </div>
+                    <div class="col-4">
+                        <div class="info-card card text-center p-3 h-100 border-gray shadow-sm">
+                            <div class="text-warning mb-1">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-half"></i>
+                            </div>
+                            <span class="small fw-medium">4.8/5</span>
+                            <span class="small text-muted" style="font-size: 0.75rem;">124 opiniones</span>
+                        </div>
+                    </div>
                 </div>
             </div>
-            <p class="small text-muted mt-2">Máximo: 45 unidades disponibles</p>
+
+            <!-- Right Column: Details & Pricing -->
+            <div class="col-lg-6">
+                <div class="d-flex flex-column h-100">
+
+                    <!-- Title & Brand -->
+                    <div class="mb-4">
+                        <span class="badge badge-category mb-2">Frenos</span>
+                        <h1 class="fw-bold fs-2 text-dark mb-1">Frenos de Disco Delanteros</h1>
+                        <p class="brand-text fw-medium fs-5 mb-0">Marca: Brembo</p>
+                    </div>
+
+                    <!-- Price Block -->
+                    <div class="price-card card bg-light border-0 p-4 rounded-4 mb-4">
+                        <div class="d-flex align-items-baseline gap-3 mb-2">
+                            <h2 class="fw-bold fs-1 text-dark mb-0">$1,299</h2>
+                            <span class="text-muted text-decoration-line-through fs-5">$1,500</span>
+                            <span class="badge bg-danger ms-auto">-15% OFF</span>
+                        </div>
+                        <p class="text-muted small mb-0"><i class="bi bi-info-circle me-1"></i> Precios incluyen IVA</p>
+                    </div>
+
+                    <!-- Description -->
+                    <div class="mb-4">
+                        <h5 class="fw-bold text-dark mb-3">Descripción</h5>
+                        <p class="text-muted" style="line-height: 1.6;">
+                            Juego de discos de freno de alto rendimiento diseñados específicamente para proporcionar la
+                            máxima potencia de frenado y disipación de calor. Fabricados con aleaciones de primera
+                            calidad que garantizan durabilidad y resistencia al desgaste prematuro.
+                        </p>
+                    </div>
+
+                    <!-- Add to Cart Action -->
+                    <div class="card border-gray p-4 rounded-4 shadow-sm mb-4 bg-white mt-auto">
+                        <div class="row g-3 align-items-center">
+                            <div class="col-auto">
+                                <label class="col-form-label fw-medium text-dark">Cantidad:</label>
+                            </div>
+                            <div class="col-3 col-sm-2">
+                                <input type="number"
+                                    class="form-control text-center shadow-none focus-ring focus-ring-light border-gray input-qty"
+                                    value="1" min="1" max="15">
+                            </div>
+                            <div class="col">
+                                <button class="btn btn-primary w-100 py-2 fw-medium btn-add-cart" type="button">
+                                    <i class="bi bi-cart-plus me-2"></i> Agregar al Carrito
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
         </div>
-    </div>
-</div>
-{% endblock %}
+
+        <!-- Specifications Table -->
+        <div class="row mt-5">
+            <div class="col-12">
+                <h4 class="fw-bold mb-4">Especificaciones Técnicas</h4>
+                <div class="card border-gray overflow-hidden rounded-4 shadow-sm bg-white">
+                    <table class="table mb-0 table-striped-columns custom-table">
+                        <tbody>
+                            <tr>
+                                <th class="w-25 bg-light p-3 text-muted fw-medium border-end">Material</th>
+                                <td class="p-3 bg-white">Aleación de Hierro Fundido</td>
+                            </tr>
+                            <tr>
+                                <th class="w-25 bg-light p-3 text-muted fw-medium border-end">Diámetro Exterior</th>
+                                <td class="p-3 bg-white">280 mm</td>
+                            </tr>
+                            <tr>
+                                <th class="w-25 bg-light p-3 text-muted fw-medium border-end">Grosor Mínimo</th>
+                                <td class="p-3 bg-white">22 mm</td>
+                            </tr>
+                            <tr>
+                                <th class="w-25 bg-light p-3 text-muted fw-medium border-end">Peso</th>
+                                <td class="p-3 bg-white">4.5 kg por disco</td>
+                            </tr>
+                            <tr>
+                                <th class="w-25 bg-light p-3 text-muted fw-medium border-end">Garantía</th>
+                                <td class="p-3 bg-white">12 meses contra defectos de fábrica</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-4 border-top bg-white mt-auto">
+        <div class="container text-center">
+            <span class="text-muted small">© 2026 MACUIN - Todos los derechos reservados</span>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/static/js/productos.js"></script>
+</body>
+
+</html>

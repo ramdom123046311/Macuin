@@ -1,0 +1,66 @@
+body {
+    font-family: 'Inter', sans-serif;
+    color: #1F2937;
+    background-color: #F8F9FA !important;
+}
+
+.btn-init-register {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-init-register:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(13, 110, 253, 0.2) !important;
+}
+
+.register-modal {
+    border-radius: 20px;
+}
+
+.form-control:focus,
+.btn-close:focus {
+    box-shadow: none;
+    border-color: #dee2e6;
+    background-color: #fff !important;
+}
+
+.input-group-text {
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+
+.form-control {
+    border-top-right-radius: 10px !important;
+    border-bottom-right-radius: 10px !important;
+}
+
+.toggle-pwd {
+    border-top-right-radius: 10px !important;
+    border-bottom-right-radius: 10px !important;
+    background-color: #f8f9fa;
+    border-color: #dee2e6;
+}
+
+.toggle-pwd:hover {
+    background-color: #e9ecef;
+}
+
+.btn-register {
+    background-color: #0d6efd;
+    transition: all 0.2s ease-in-out;
+}
+
+.btn-register:hover {
+    background-color: #0b5ed7;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(13, 110, 253, 0.2) !important;
+}
+
+.modal.fade .modal-dialog {
+    transition: transform .3s ease-out;
+    transform: scale(0.95);
+}
+
+.modal.show .modal-dialog {
+    transform: scale(1);
+}
